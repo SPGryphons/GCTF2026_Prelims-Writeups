@@ -95,9 +95,7 @@ $ cat id_ed25519.pub
 ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIFK/CP7dpiJq2kmAlk33DnZUWH1dNyox8OqGAFVXggbG github
 
 $ cat id_ed25519
------BEGIN OPENSSH PRIVATE KEY-----
-< redacted >
------END OPENSSH PRIVATE KEY-----
+< redacted ssh key>
 ```
 
 This may seem useless at first since we do not have any machine we know of to `ssh` into but we there is one interesting thing we can do with this.
